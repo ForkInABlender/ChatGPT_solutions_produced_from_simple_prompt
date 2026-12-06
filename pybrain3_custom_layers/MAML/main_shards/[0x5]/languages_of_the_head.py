@@ -305,10 +305,10 @@ class CompactEncoder:
 
 encoder = CompactEncoder()
 
-original = (
-"The memory stores information. Hello world!\n"
-"UnmappedWord example."
-)
+original = """
+"so pissed of that they'll do this while embarrassed and scared so they talk entirely out their asshole making it harder for me to"
+"""
+
 encoded = encoder.encode(original)
 encoder.save_vocabulary("language_vocabulary.json")
 
