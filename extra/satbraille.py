@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+# Dylan Kenneth Eliot
 """
 satbraille - live Braille rendering of composited open-access satellite imagery.
 
@@ -19,7 +19,10 @@ Usage:
 
 Note: pass negative bboxes as --bbox=-125,31,-113,42 (equals form).
 Requires: python3 with Pillow. Everything else is stdlib.
+
+this took little time. but at least you'll know some of the weather with a top down view.
 """
+
 
 import argparse
 import datetime
